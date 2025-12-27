@@ -1,0 +1,12 @@
+build
+test
+.DS_Store
+.vscode/
+*.exe
+*.o
+*.out
+*.log
+*.obj
+*.ilk
+*.pdb
+*.idb
